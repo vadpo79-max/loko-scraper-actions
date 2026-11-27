@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-11-20T14:40:15.447Z",
+  "generatedAt": "2026-11-27T15:53:47.560Z",
   "source": "https://r.jina.ai/https://www.fclm.ru/schedule/",
-  "count": 4,
+  "count": 2,
   "fixtures": [
-    {
-      "title": "Родина — Локомотив",
-      "isHome": false,
-      "startISO": "2026-11-22T16:00:00.000Z",
-      "endISO": "2026-11-22T18:00:00.000Z",
-      "location": "",
-      "competition": "Альфа-Банк РПЛ",
-      "round": "Тур 15"
-    },
-    {
-      "title": "Локомотив — Ростов",
-      "isHome": true,
-      "startISO": "2026-11-25T17:30:00.000Z",
-      "endISO": "2026-11-25T19:30:00.000Z",
-      "location": "РЖД Арена, Москва",
-      "competition": "Fonbet Кубок России",
-      "round": "Тур 6"
-    },
     {
       "title": "Локомотив — Динамо Мх",
       "isHome": true,

@@ -1,5 +1,5 @@
 USED: https://r.jina.ai/https://www.fclm.ru/schedule/
-FOUND: 4
+FOUND: 2
 ---
 Title: Календарь игр
 
@@ -480,7 +480,7 @@ Fonbet Кубок России, Тур 5
 
 Родина
 
-vs
+0 : 1
 
 ![Image 60: Локомотив](https://www.fclm.ru/upload/teams/5fb/namz3ztp1dpczmwvoi8g913u2k0qaoby.png)
 
@@ -496,7 +496,7 @@ Fonbet Кубок России, Тур 6
 
 Локомотив
 
-vs
+0 : 2
 
 ![Image 62: Ростов](https://www.fclm.ru/upload/teams/e35/vecg3ch9ceo87kbk70b916wxediqrbpt.png)
 
