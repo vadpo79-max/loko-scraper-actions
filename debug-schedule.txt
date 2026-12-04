@@ -1,9 +1,11 @@
 USED: https://r.jina.ai/https://www.fclm.ru/schedule/
-FOUND: 2
+FOUND: 1
 ---
 Title: Календарь игр
 
 URL Source: https://www.fclm.ru/schedule/
+
+Published Time: Fri, 20 Nov 2026 13:07:57 GMT
 
 Markdown Content:
 27.06
